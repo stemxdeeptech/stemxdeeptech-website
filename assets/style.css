@@ -312,3 +312,15 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .site-footer a { color: var(--ink); }
 .site-footer p { color: var(--ink-soft); }
 @media (max-width: 760px) { .site-footer .wrap { grid-template-columns: 1fr; } }
+
+/* ---------- Founders ---------- */
+.person { display: grid; grid-template-columns: 120px 1fr; gap: 1.5rem; align-items: start; }
+.person + .person { margin-top: 2.5rem; padding-top: 2.5rem; border-top: 1px solid var(--rule); }
+.person img { width: 120px; height: 150px; object-fit: cover; border-radius: var(--radius-s); background: var(--paper-2); }
+@media (max-width: 520px) {
+  .person { grid-template-columns: 1fr; gap: 1rem; }
+}
+.founders { max-width: 860px; }
+.founders .person img { width: 140px; height: 175px; }
+.founders .person { grid-template-columns: 140px 1fr; gap: 2rem; }
+@media (max-width: 520px) { .founders .person { grid-template-columns: 1fr; gap: 1rem; } }
