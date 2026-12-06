@@ -48,7 +48,9 @@
         if (!res.ok) throw new Error('bad status');
         form.reset();
         status.className = 'form-status ok';
-        status.textContent = "You're on the waitlist. We'll email you when your batch opens.";
+        status.textContent = form.querySelector('input[name="form"][value="organisation-proposal"]')
+          ? "Request received. We'll contact you within two working days to arrange the first call."
+          : "You're on the waitlist. We'll email you when your batch opens.";
       })
       .catch(function () {
         status.className = 'form-status err';
